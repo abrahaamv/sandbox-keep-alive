@@ -1,0 +1,16 @@
+{
+  "name": "sandbox-keep-alive",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Mantiene vivo un sandbox de Orchids.app mediante polling y refresco de tokens Clerk",
+  "scripts": {
+    "start": "node src/index.js",
+    "pm2": "pm2 start ecosystem.config.js",
+    "pm2:stop": "pm2 stop sandbox-keep-alive",
+    "pm2:logs": "pm2 logs sandbox-keep-alive"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.0"
+  }
+}
